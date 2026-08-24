@@ -402,12 +402,29 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);colo
 
 <p><strong>Selection and provenance.</strong> The configuration above was chosen
 from eight candidates ranked on LookBench itself, so the headline carries the upward bias of a
-maximum over eight. Two things bound that. The figure was independently reproduced at
-<strong>67.59</strong> by a separately built harness &mdash; different encode path, different
-scorer, different handling of the distractor pool. And when the configuration is instead selected
-on a held-out DeepFashion In-shop development set, with LookBench scored once on the winner,
-score-level fusion gains <strong>+0.56</strong> over the FashionSigLIP baseline; that is the honest
-size of that class of intervention, and it is smaller than an on-benchmark ranking implies.
+maximum over eight. We have now measured that bias directly rather than bounding it. Selecting
+the configuration on the two <code>aigen</code> subsets (353 queries) and reading the winner on
+the two <code>real</code> subsets (1,992 queries, disjoint, same domain), the arm chosen on the
+held-out slice <em>is</em> the arm that scores best on the reported slice: <strong>selection
+penalty +0.00</strong>, with a margin of +0.85 between first and second on the selection slice.
+The maximum-over-eight did not pick a lucky arm. Two of the eight had no per-subset scores on
+record and were re-measured for this check with the evaluation harness unchanged; the harness was
+validated first by reproducing a known arm's <code>aigen_streetlook</code> figure of 74.38
+exactly. One arm, ranked seventh of eight, is excluded because its checkpoint no longer exists;
+it sits some 14 to 18 points below the winner on the selection slice and cannot change the
+outcome. Reproduce with <code>python3 -m benchmark.lookbench_honest_headline</code>.
+That the test can fail is not hypothetical: applied to a query-side test-time-augmentation
+experiment on this same benchmark, the identical protocol turned a reported +0.94 into
+<strong>+0.00</strong>, a selection penalty of 1.05 points, and that experiment is withdrawn
+(<code>python3 -m benchmark.lookbench_honest_tta</code>). The headline figure was also
+independently reproduced at 67.59 by a separately built harness &mdash; different encode path,
+different scorer, different handling of the distractor pool. And when the configuration is
+instead selected on a held-out DeepFashion In-shop development set, with LookBench scored once
+on the winner, score-level fusion gains +0.56 over the FashionSigLIP baseline; that is the
+honest size of that class of intervention. A note on the comparison itself: our same-slice
+figure on the <code>real</code> subsets is 65.32, while GR-Pro's published 67.38 spans all four
+subsets including the easier <code>aigen</code> ones, where every model scores far higher. Those
+two numbers are on different query sets and we do not treat them as comparable.
 GR-Pro and GR-Lite rows are the authors' published figures and have not been re-run in this
 harness, unlike Tianmu-MERE.</p>
 

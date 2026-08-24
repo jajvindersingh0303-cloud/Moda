@@ -1,0 +1,68 @@
+{
+ "protocol": "select on aigen (353), report on real (1,992); pre-registered",
+ "selected_arm": "full+rot10",
+ "baseline_real": 65.26,
+ "selected_real": 65.26,
+ "honest_delta": 0.0,
+ "argmax_on_test_arm": "full+center+upper",
+ "argmax_on_test_value": 66.31,
+ "selection_penalty": 1.05,
+ "dev_margin_1st_2nd": 0.01,
+ "dev_discriminates": false,
+ "rows": [
+  {
+   "arm": "baseline_full",
+   "dev_aigen": 80.74,
+   "test_real": 65.26,
+   "overall_do_not_select_on_this": 67.59
+  },
+  {
+   "arm": "full+center",
+   "dev_aigen": 79.32,
+   "test_real": 65.76,
+   "overall_do_not_select_on_this": 67.8
+  },
+  {
+   "arm": "full+upper",
+   "dev_aigen": 81.58,
+   "test_real": 66.22,
+   "overall_do_not_select_on_this": 68.53
+  },
+  {
+   "arm": "full+lower",
+   "dev_aigen": 79.89,
+   "test_real": 65.06,
+   "overall_do_not_select_on_this": 67.29
+  },
+  {
+   "arm": "full+rot10",
+   "dev_aigen": 81.59,
+   "test_real": 65.26,
+   "overall_do_not_select_on_this": 67.72
+  },
+  {
+   "arm": "full+center+upper",
+   "dev_aigen": 80.17,
+   "test_real": 66.31,
+   "overall_do_not_select_on_this": 68.4
+  },
+  {
+   "arm": "full+center+lower",
+   "dev_aigen": 79.32,
+   "test_real": 65.16,
+   "overall_do_not_select_on_this": 67.29
+  },
+  {
+   "arm": "full+upper+lower",
+   "dev_aigen": 81.3,
+   "test_real": 66.01,
+   "overall_do_not_select_on_this": 68.31
+  },
+  {
+   "arm": "full+center+upper+lower",
+   "dev_aigen": 81.3,
+   "test_real": 65.77,
+   "overall_do_not_select_on_this": 68.1
+  }
+ ]
+}

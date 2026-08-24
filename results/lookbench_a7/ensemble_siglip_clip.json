@@ -1,0 +1,111 @@
+{
+ "arm": "ensemble_siglip_clip",
+ "ok": true,
+ "control": false,
+ "subsets": [
+  "ALL (ensemble script has no --subsets flag)"
+ ],
+ "raw": {
+  "ensemble_tta_eval.json": {
+   "ensemble": {
+    "real_studio_flat": {
+     "subset": "real_studio_flat",
+     "n_queries": 1011,
+     "fine_recall": {
+      "recall@1": 67.66,
+      "recall@5": 84.08,
+      "recall@10": 90.01,
+      "recall@20": 93.77
+     },
+     "coarse_recall": {
+      "recall@1": 90.21,
+      "recall@5": 94.96,
+      "recall@10": 96.54,
+      "recall@20": 97.92
+     },
+     "id_recall": {
+      "recall@1": 57.07,
+      "recall@5": 80.32,
+      "recall@10": 86.55,
+      "recall@20": 91.59
+     },
+     "ndcg@5": 52.95,
+     "mrr": 67.65
+    },
+    "aigen_studio": {
+     "subset": "aigen_studio",
+     "n_queries": 193,
+     "fine_recall": {
+      "recall@1": 76.17,
+      "recall@5": 93.78,
+      "recall@10": 95.85,
+      "recall@20": 96.89
+     },
+     "coarse_recall": {
+      "recall@1": 88.08,
+      "recall@5": 98.45,
+      "recall@10": 98.45,
+      "recall@20": 100.0
+     },
+     "id_recall": {
+      "recall@1": 69.95,
+      "recall@5": 90.67,
+      "recall@10": 93.26,
+      "recall@20": 94.82
+     },
+     "ndcg@5": 60.98,
+     "mrr": 79.24
+    },
+    "real_streetlook": {
+     "subset": "real_streetlook",
+     "n_queries": 981,
+     "fine_recall": {
+      "recall@1": 57.39,
+      "recall@5": 72.48,
+      "recall@10": 78.08,
+      "recall@20": 81.65
+     },
+     "coarse_recall": {
+      "recall@1": 76.35,
+      "recall@5": 88.28,
+      "recall@10": 90.52,
+      "recall@20": 92.86
+     },
+     "id_recall": {
+      "recall@1": 43.43,
+      "recall@5": 63.3,
+      "recall@10": 68.2,
+      "recall@20": 73.7
+     },
+     "ndcg@5": 43.48,
+     "mrr": 52.65
+    },
+    "aigen_streetlook": {
+     "subset": "aigen_streetlook",
+     "n_queries": 160,
+     "fine_recall": {
+      "recall@1": 72.5,
+      "recall@5": 90.0,
+      "recall@10": 93.12,
+      "recall@20": 96.88
+     },
+     "coarse_recall": {
+      "recall@1": 88.75,
+      "recall@5": 95.0,
+      "recall@10": 97.5,
+      "recall@20": 97.5
+     },
+     "id_recall": {
+      "recall@1": 62.5,
+      "recall@5": 87.5,
+      "recall@10": 90.62,
+      "recall@20": 93.75
+     },
+     "ndcg@5": 57.14,
+     "mrr": 73.13
+    }
+   }
+  }
+ },
+ "seconds": 3297
+}
