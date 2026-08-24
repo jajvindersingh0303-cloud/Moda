@@ -1,0 +1,88 @@
+{
+ "baseline_full": {
+  "overall": 67.59,
+  "per_subset": {
+   "real_studio_flat": 70.23,
+   "aigen_studio": 80.31,
+   "real_streetlook": 60.14,
+   "aigen_streetlook": 81.25
+  }
+ },
+ "full+center": {
+  "overall": 67.8,
+  "per_subset": {
+   "real_studio_flat": 70.52,
+   "aigen_studio": 77.72,
+   "real_streetlook": 60.86,
+   "aigen_streetlook": 81.25
+  }
+ },
+ "full+upper": {
+  "overall": 68.53,
+  "per_subset": {
+   "real_studio_flat": 71.32,
+   "aigen_studio": 79.79,
+   "real_streetlook": 60.96,
+   "aigen_streetlook": 83.75
+  }
+ },
+ "full+lower": {
+  "overall": 67.29,
+  "per_subset": {
+   "real_studio_flat": 70.13,
+   "aigen_studio": 78.76,
+   "real_streetlook": 59.84,
+   "aigen_streetlook": 81.25
+  }
+ },
+ "full+rot10": {
+  "overall": 67.72,
+  "per_subset": {
+   "real_studio_flat": 70.13,
+   "aigen_studio": 80.83,
+   "real_streetlook": 60.24,
+   "aigen_streetlook": 82.5
+  }
+ },
+ "full+center+upper": {
+  "overall": 68.4,
+  "per_subset": {
+   "real_studio_flat": 70.82,
+   "aigen_studio": 79.27,
+   "real_streetlook": 61.67,
+   "aigen_streetlook": 81.25
+  }
+ },
+ "full+center+lower": {
+  "overall": 67.29,
+  "per_subset": {
+   "real_studio_flat": 69.73,
+   "aigen_studio": 77.72,
+   "real_streetlook": 60.45,
+   "aigen_streetlook": 81.25
+  }
+ },
+ "full+upper+lower": {
+  "overall": 68.31,
+  "per_subset": {
+   "real_studio_flat": 70.62,
+   "aigen_studio": 81.35,
+   "real_streetlook": 61.26,
+   "aigen_streetlook": 81.25
+  }
+ },
+ "full+center+upper+lower": {
+  "overall": 68.1,
+  "per_subset": {
+   "real_studio_flat": 70.43,
+   "aigen_studio": 79.79,
+   "real_streetlook": 60.96,
+   "aigen_streetlook": 83.12
+  }
+ },
+ "best": {
+  "views": "full+upper",
+  "overall": 68.53,
+  "delta": 0.94
+ }
+}

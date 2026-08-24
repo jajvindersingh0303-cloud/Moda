@@ -1,0 +1,143 @@
+{
+ "arm": "fashionclip",
+ "ok": true,
+ "control": false,
+ "subsets": [
+  "real_studio_flat",
+  "aigen_studio",
+  "real_streetlook",
+  "aigen_streetlook"
+ ],
+ "raw": {
+  "baseline_eval.json": {
+   "fashionclip": {
+    "model": "Marqo-FashionCLIP",
+    "hf_hub": "hf-hub:Marqo/marqo-fashionCLIP",
+    "emb_dim": 512,
+    "device": "cuda",
+    "subsets": {
+     "real_studio_flat": {
+      "subset": "real_studio_flat",
+      "n_queries": 1011,
+      "n_gallery_subset": 3951,
+      "n_gallery_noise": 58275,
+      "n_gallery_total": 62226,
+      "fine_recall": {
+       "recall@1": 63.9,
+       "recall@5": 82.59,
+       "recall@10": 87.73,
+       "recall@20": 91.59
+      },
+      "coarse_recall": {
+       "recall@1": 87.34,
+       "recall@5": 93.67,
+       "recall@10": 94.96,
+       "recall@20": 96.24
+      },
+      "id_recall": {
+       "recall@1": 53.81,
+       "recall@5": 77.45,
+       "recall@10": 83.88,
+       "recall@20": 89.02
+      },
+      "ndcg@5": 49.51,
+      "mrr": 64.42,
+      "elapsed_sec": 236.7
+     },
+     "aigen_studio": {
+      "subset": "aigen_studio",
+      "n_queries": 193,
+      "n_gallery_subset": 979,
+      "n_gallery_noise": 58275,
+      "n_gallery_total": 59254,
+      "fine_recall": {
+       "recall@1": 62.69,
+       "recall@5": 84.97,
+       "recall@10": 91.71,
+       "recall@20": 94.3
+      },
+      "coarse_recall": {
+       "recall@1": 78.24,
+       "recall@5": 92.75,
+       "recall@10": 96.89,
+       "recall@20": 98.45
+      },
+      "id_recall": {
+       "recall@1": 56.99,
+       "recall@5": 82.38,
+       "recall@10": 89.64,
+       "recall@20": 92.23
+      },
+      "ndcg@5": 51.79,
+      "mrr": 68.61,
+      "elapsed_sec": 16.9
+     },
+     "real_streetlook": {
+      "subset": "real_streetlook",
+      "n_queries": 981,
+      "n_gallery_subset": 3278,
+      "n_gallery_noise": 58275,
+      "n_gallery_total": 61553,
+      "fine_recall": {
+       "recall@1": 53.62,
+       "recall@5": 67.79,
+       "recall@10": 75.64,
+       "recall@20": 79.61
+      },
+      "coarse_recall": {
+       "recall@1": 69.22,
+       "recall@5": 84.51,
+       "recall@10": 88.48,
+       "recall@20": 90.42
+      },
+      "id_recall": {
+       "recall@1": 39.25,
+       "recall@5": 60.45,
+       "recall@10": 66.36,
+       "recall@20": 70.34
+      },
+      "ndcg@5": 38.79,
+      "mrr": 48.79,
+      "elapsed_sec": 621.1
+     },
+     "aigen_streetlook": {
+      "subset": "aigen_streetlook",
+      "n_queries": 160,
+      "n_gallery_subset": 571,
+      "n_gallery_noise": 58275,
+      "n_gallery_total": 58846,
+      "fine_recall": {
+       "recall@1": 63.75,
+       "recall@5": 83.12,
+       "recall@10": 86.25,
+       "recall@20": 87.5
+      },
+      "coarse_recall": {
+       "recall@1": 80.0,
+       "recall@5": 91.25,
+       "recall@10": 94.38,
+       "recall@20": 95.0
+      },
+      "id_recall": {
+       "recall@1": 55.62,
+       "recall@5": 80.0,
+       "recall@10": 83.75,
+       "recall@20": 85.0
+      },
+      "ndcg@5": 49.84,
+      "mrr": 65.77,
+      "elapsed_sec": 8.5
+     },
+     "overall": {
+      "fine_recall@1": 59.49,
+      "coarse_recall@1": 78.51,
+      "id_recall@1": 48.1,
+      "ndcg@5": 45.24,
+      "total_queries": 2345
+     }
+    }
+   }
+  }
+ },
+ "seconds": 1331
+}

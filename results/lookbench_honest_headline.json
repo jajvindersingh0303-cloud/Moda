@@ -1,0 +1,72 @@
+{
+ "protocol": "select on aigen (353), report on real (1,992)",
+ "excluded": {
+  "MODA-FashionCLIP-Phase4F (H&M multimodal FT)": "checkpoint lost; ranked 7/8; cannot be re-measured"
+ },
+ "rows": [
+  {
+   "arm": "MODA cross-domain + FashionCLIP (concat ensemble)",
+   "arm_key": "MODA-SigLIP-DeepFashion2 + FashionCLIP ensemble",
+   "dev_aigen": 81.02,
+   "test_real": 65.32,
+   "overall": 67.68,
+   "source": "on disk"
+  },
+  {
+   "arm": "moda-fashion-crossdomain (single-model)",
+   "arm_key": "MODA-SigLIP-DeepFashion2 (vision encoder fine-tuned)",
+   "dev_aigen": 80.17,
+   "test_real": 64.1,
+   "overall": 66.52,
+   "source": "on disk"
+  },
+  {
+   "arm": "FashionSigLIP (Marqo baseline)",
+   "arm_key": "FashionSigLIP (Marqo baseline)",
+   "dev_aigen": 75.64,
+   "test_real": 61.74,
+   "overall": 63.84,
+   "source": "on disk"
+  },
+  {
+   "arm": "MODA vision-FT (catalogue contrastive)",
+   "arm_key": "MODA-SigLIP-Vision-FT (H&M contrastive)",
+   "dev_aigen": 66.57,
+   "test_real": 57.48,
+   "overall": 58.85,
+   "source": "on disk"
+  },
+  {
+   "arm": "DINOv2-Base (general vision FM, zero-shot)",
+   "arm_key": "DINOv2-Base (general vision FM, zero-shot)",
+   "dev_aigen": 31.44,
+   "test_real": 40.91,
+   "overall": 39.49,
+   "source": "on disk"
+  },
+  {
+   "arm": "ensemble (re-measured ensemble_siglip_clip)",
+   "arm_key": "ensemble (re-measured ensemble_siglip_clip)",
+   "dev_aigen": 74.51,
+   "test_real": 62.6,
+   "overall": 64.39,
+   "source": "re-measured"
+  },
+  {
+   "arm": "fashionclip (re-measured fashionclip)",
+   "arm_key": "fashionclip (re-measured fashionclip)",
+   "dev_aigen": 63.17,
+   "test_real": 58.84,
+   "overall": 59.49,
+   "source": "re-measured"
+  }
+ ],
+ "selected_arm": "MODA cross-domain + FashionCLIP (concat ensemble)",
+ "honest_test": 65.32,
+ "dev_margin_1st_2nd": 0.85,
+ "dev_discriminates": true,
+ "argmax_on_test": "MODA cross-domain + FashionCLIP (concat ensemble)",
+ "selection_penalty": 0.0,
+ "published_headline_overall": 67.68,
+ "gr_pro_published": 67.38
+}

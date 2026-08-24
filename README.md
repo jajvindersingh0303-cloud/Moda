@@ -23,7 +23,7 @@ Find products from a photo, or from a sentence. Measured at full corpus, one har
 
 | | Result | Measured against |
 |---|---|---|
-| **Image to image** | `moda-fashion-distilled` — **Fine R@1 67.63** on LookBench, the top open model | above a 1.24B-parameter model, at 203M |
+| **Image to image** | `moda-fashion-distilled` — **Fine R@1 67.63** on LookBench, the top open model | above a 1.24B-parameter model, at 203M; **selection penalty measured at +0.00** |
 | **Text to image** | `moda-pro-lite-plus` leads the ≤250M class on catalogue search: **KAGL +10.9%, Polyvore +8.7%** over MODA | both significant under a paired bootstrap |
 | **Text to image** | `moda-duo` routes each query by its shape and beats **both** its constituents on a mixed workload: **+5.0% / +5.4%** pooled over 12,000 queries | both significant under a paired bootstrap |
 | **Text to image** | MODA: **5 of 6** full-corpus wins over its own base model | at identical parameters and dimensions |
@@ -254,6 +254,26 @@ A different task from Blog 1-5. No text queries, no H&M catalog, no reranker. Lo
 | FashionCLIP (our reproduction) | 512 | 59.36 | 78.46 | 45.20 | -4.48 |
 | MODA-SigLIP-CrossDomain (single model) | 768 | 66.52 | 85.67 | 52.46 | **+2.68** |
 | **MODA-SigLIP-single + FashionCLIP ensemble** *(not released; 2 models)* | **2048** | **67.68** | **86.74** | **53.85** | **+3.84** |
+
+**Was the headline just the best of eight?** No — we measured it. Selecting the configuration
+on the two `aigen` subsets (353 queries) and reading the winner on the two disjoint `real`
+subsets (1,992), the arm chosen on held-out data is the same arm that scores best on the
+reported data: **selection penalty +0.00**, margin +0.85 over second place.
+
+The protocol can fail, which is the point of quoting it. Applied to a query-side test-time
+augmentation experiment on this same benchmark, it turned a reported **+0.94 into +0.00** — a
+1.05-point selection penalty — and that experiment is withdrawn.
+
+```bash
+python3 -m benchmark.lookbench_honest_headline   # selection penalty on the headline
+python3 -m benchmark.lookbench_honest_tta        # the withdrawn TTA result
+```
+
+One caveat we will not paper over: our same-slice figure on the `real` subsets is **65.32**,
+while GR-Pro's published **67.38** spans all four subsets including the easier `aigen` ones,
+where every model scores far higher. Those are different query sets. GR-Pro publishes no
+per-subset breakdown and no weights, so we cannot put both on the same footing, and we do not
+claim to beat it.
 
 Win-loss across all metric × subset cells: 14W / 1T / 0L for the standalone fine-tuned model; 12W / 0T / 1L for the ensemble (the loss is a 1-query flip on a saturated subset). Data leakage check passed on every training pool.
 
