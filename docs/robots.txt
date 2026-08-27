@@ -42,3 +42,4 @@ Allow: /
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://hopit-ai.github.io/Moda/sitemap.xml
+Sitemap: https://hopit-ai.github.io/sitemap.xml
