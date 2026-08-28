@@ -318,6 +318,7 @@ pre{padding:12px 14px;overflow-x:auto}
 .note{border-left:3px solid var(--line);padding:.1rem 0 .1rem 1rem;color:var(--muted);margin:1.25rem 0}
 footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
 </style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="d2da9a9d-2219-48ce-a1ff-d75199950689"></script>
 </head>
 <body>
 <div class="wrap">
@@ -327,11 +328,11 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);colo
 <p class="tags">6 public text-to-image benchmarks at full corpus · LookBench image-to-image · 6 open models + 1 retrieval system + hosted MODA Pro</p>
 
 <div class="btns">
-  <a href="https://github.com/hopit-ai/Moda">GitHub repository</a>
-  <a href="https://huggingface.co/HopitAI">Models on Hugging Face</a>
-  <a href="https://github.com/hopit-ai/Moda/blob/main/REPRODUCE.md">Reproduce these numbers</a>
+  <a href="https://github.com/hopit-ai/Moda" data-umami-event="gh:Moda">GitHub repository</a>
+  <a href="https://huggingface.co/HopitAI" data-umami-event="hf:org">Models on Hugging Face</a>
+  <a href="https://github.com/hopit-ai/Moda/blob/main/REPRODUCE.md" data-umami-event="gh:Moda/REPRODUCE.md">Reproduce these numbers</a>
   <a href="https://calendly.com/arkid_/new-meeting?back=1">Book a call</a>
-  <a href="https://huggingface.co/spaces/HopitAI/moda-fashion-search">Interactive demo</a>
+  <a href="https://huggingface.co/spaces/HopitAI/moda-fashion-search" data-umami-event="hf:org">Interactive demo</a>
 </div>
 
 
@@ -339,11 +340,11 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);colo
 <table>
 <thead><tr><th>Model</th><th>What it is</th><th>Availability</th></tr></thead>
 <tbody>
-<tr><td><strong>MODA</strong> (203M)</td><td>Zero-new-parameter serving recipe over frozen FashionSigLIP; 5 of 6 full-corpus wins over its own base</td><td>open source + <a href="https://huggingface.co/HopitAI/moda-fashionsiglip-multiview-203m">open weights</a></td></tr>
-<tr><td><strong>MODA Pro Lite</strong> (213M)</td><td>Trained encoder (verified fashion-vocab build of a SigLIP2 base); beats MODA on catalog search as a plain bi-encoder. <strong>MODA Pro Lite+</strong> adds a serving recipe calibrated for it, still one vector per item</td><td><a href="https://huggingface.co/HopitAI/moda-pro-lite">open weights</a></td></tr>
-<tr><td><strong>MODA Duo</strong></td><td>Routes each query to MODA or MODA Pro Lite+ by its shape; one encoder and one nearest-neighbour query per search. Beats both constituents on a mixed workload</td><td>open recipe · <a href="https://huggingface.co/HopitAI/moda-duo">open weights</a></td></tr>
+<tr><td><strong>MODA</strong> (203M)</td><td>Zero-new-parameter serving recipe over frozen FashionSigLIP; 5 of 6 full-corpus wins over its own base</td><td>open source + <a href="https://huggingface.co/HopitAI/moda-fashionsiglip-multiview-203m" data-umami-event="hf:moda-fashionsiglip-multiview-203m">open weights</a></td></tr>
+<tr><td><strong>MODA Pro Lite</strong> (213M)</td><td>Trained encoder (verified fashion-vocab build of a SigLIP2 base); beats MODA on catalog search as a plain bi-encoder. <strong>MODA Pro Lite+</strong> adds a serving recipe calibrated for it, still one vector per item</td><td><a href="https://huggingface.co/HopitAI/moda-pro-lite" data-umami-event="hf:moda-pro-lite">open weights</a></td></tr>
+<tr><td><strong>MODA Duo</strong></td><td>Routes each query to MODA or MODA Pro Lite+ by its shape; one encoder and one nearest-neighbour query per search. Beats both constituents on a mixed workload</td><td>open recipe · <a href="https://huggingface.co/HopitAI/moda-duo" data-umami-event="hf:moda-duo">open weights</a></td></tr>
 <tr><td><strong>MODA Pro</strong></td><td>Our hosted retrieval system. <strong>Rank 1 or 2 on five of six full-corpus benchmarks</strong> at single-model query latency and cost</td><td>closed · <a href="https://hopit.ai">hosted by Hopit AI</a></td></tr>
-<tr><td><strong>MODA-SigLIP-Distilled</strong> (203M)</td><td>Image-to-image specialist. #1 open model on LookBench</td><td><a href="https://huggingface.co/HopitAI/moda-fashion-distilled">open weights</a> (+3 variants)</td></tr>
+<tr><td><strong>MODA-SigLIP-Distilled</strong> (203M)</td><td>Image-to-image specialist. #1 open model on LookBench</td><td><a href="https://huggingface.co/HopitAI/moda-fashion-distilled" data-umami-event="hf:moda-fashion-distilled">open weights</a> (+3 variants)</td></tr>
 </tbody>
 </table>
 
@@ -353,7 +354,7 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);colo
 <h3>Models under 250M parameters</h3>
 <p>The size class most production deployments use. Best per row in green, second in bold:</p>
 <table>
-<thead><tr><th>Benchmark (corpus)</th><th><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus">MODA Pro Lite+</a><br><span class="muted">213M · with recipe</span></th><th><a href="https://huggingface.co/HopitAI/moda-fashionsiglip-multiview-203m">MODA</a><br><span class="muted">203M</span></th><th><a href="https://huggingface.co/Marqo/marqo-fashionSigLIP">FashionSigLIP</a><br><span class="muted">203M</span></th><th><a href="https://huggingface.co/HopitAI/moda-pro-lite">MODA Pro Lite</a><br><span class="muted">213M · bare</span></th></tr></thead>
+<thead><tr><th>Benchmark (corpus)</th><th><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus" data-umami-event="hf:moda-pro-lite-plus">MODA Pro Lite+</a><br><span class="muted">213M · with recipe</span></th><th><a href="https://huggingface.co/HopitAI/moda-fashionsiglip-multiview-203m" data-umami-event="hf:moda-fashionsiglip-multiview-203m">MODA</a><br><span class="muted">203M</span></th><th><a href="https://huggingface.co/Marqo/marqo-fashionSigLIP" data-umami-event="hf:org">FashionSigLIP</a><br><span class="muted">203M</span></th><th><a href="https://huggingface.co/HopitAI/moda-pro-lite" data-umami-event="hf:moda-pro-lite">MODA Pro Lite</a><br><span class="muted">213M · bare</span></th></tr></thead>
 <tbody>
 <tr><td>KAGL (44K)</td><td class="n win">0.3201</td><td class="n">0.2887</td><td class="n">0.2769</td><td class="n"><strong>0.3055</strong></td></tr>
 <tr><td>Polyvore (94K)</td><td class="n win">0.4049</td><td class="n">0.3726</td><td class="n">0.3664</td><td class="n"><strong>0.3952</strong></td></tr>
@@ -363,12 +364,12 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);colo
 <tr><td>DeepFashion Multimodal (43K)</td><td class="n">0.0133</td><td class="n"><strong>0.0147</strong></td><td class="n win">0.0148</td><td class="n">0.0118</td></tr>
 </tbody>
 </table>
-<p>Every benchmark in this class is led by a MODA-family model except DeepFashion Multimodal, where frozen FashionSigLIP itself holds a 0.8% edge. <strong><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus">MODA Pro Lite+</a> owns catalog and title search</strong> (KAGL +10.9%, Polyvore +8.7% over MODA, both significant under a paired bootstrap), storing one vector per item and issuing one nearest-neighbour query; <strong>MODA owns caption-style and instance retrieval</strong>, with 5 of 6 wins over FashionSigLIP under a paired bootstrap (confidence intervals in the <a href="https://github.com/hopit-ai/Moda">repository</a>).</p>
+<p>Every benchmark in this class is led by a MODA-family model except DeepFashion Multimodal, where frozen FashionSigLIP itself holds a 0.8% edge. <strong><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus" data-umami-event="hf:moda-pro-lite-plus">MODA Pro Lite+</a> owns catalog and title search</strong> (KAGL +10.9%, Polyvore +8.7% over MODA, both significant under a paired bootstrap), storing one vector per item and issuing one nearest-neighbour query; <strong>MODA owns caption-style and instance retrieval</strong>, with 5 of 6 wins over FashionSigLIP under a paired bootstrap (confidence intervals in the <a href="https://github.com/hopit-ai/Moda" data-umami-event="gh:Moda">repository</a>).</p>
 
 <h3>All systems, including larger models</h3>
-<p><a href="https://huggingface.co/srpone/zooclaw-fashionsiglip2">ZooClaw-FashionSigLIP2</a> (375M, <a href="https://arxiv.org/abs/2606.27708">Xue &amp; Xu 2026</a>) and SigLIP SO400M-384 (878M) measured at full corpus through the same harness; the pipeline reproduces published FashionSigLIP within +0.08%. Values come from a single aligned run. Columns are ordered by number of first places, then by top-two finishes, best on the left. Best per row in green, second in bold. All values are MAP@10 at full corpus under one evaluator (<code>pytrec_eval map_cut.10</code>).</p>
+<p><a href="https://huggingface.co/srpone/zooclaw-fashionsiglip2" data-umami-event="hf:org">ZooClaw-FashionSigLIP2</a> (375M, <a href="https://arxiv.org/abs/2606.27708">Xue &amp; Xu 2026</a>) and SigLIP SO400M-384 (878M) measured at full corpus through the same harness; the pipeline reproduces published FashionSigLIP within +0.08%. Values come from a single aligned run. Columns are ordered by number of first places, then by top-two finishes, best on the left. Best per row in green, second in bold. All values are MAP@10 at full corpus under one evaluator (<code>pytrec_eval map_cut.10</code>).</p>
 <table>
-<thead><tr><th>Benchmark (corpus)</th><th><a href="https://huggingface.co/timm/ViT-SO400M-14-SigLIP-384">SO400M</a><br><span class="muted">878M</span></th><th>MODA Pro<br><span class="muted">hosted (~400M parameters)</span></th><th><a href="https://huggingface.co/HopitAI/moda-duo">MODA Duo</a><br><span class="muted">2 indexes</span></th><th><a href="https://huggingface.co/HopitAI/moda-fashionsiglip-multiview-203m">MODA</a><br><span class="muted">203M</span></th><th><a href="https://huggingface.co/Marqo/marqo-fashionSigLIP">FashionSigLIP</a><br><span class="muted">203M</span></th><th><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus">MODA Pro Lite+</a><br><span class="muted">213M · with recipe</span></th><th><a href="https://huggingface.co/HopitAI/moda-pro-lite">MODA Pro Lite</a><br><span class="muted">213M · bare</span></th><th><a href="https://huggingface.co/srpone/zooclaw-fashionsiglip2">ZooClaw</a><br><span class="muted">375M</span></th></tr></thead>
+<thead><tr><th>Benchmark (corpus)</th><th><a href="https://huggingface.co/timm/ViT-SO400M-14-SigLIP-384" data-umami-event="hf:org">SO400M</a><br><span class="muted">878M</span></th><th>MODA Pro<br><span class="muted">hosted (~400M parameters)</span></th><th><a href="https://huggingface.co/HopitAI/moda-duo" data-umami-event="hf:moda-duo">MODA Duo</a><br><span class="muted">2 indexes</span></th><th><a href="https://huggingface.co/HopitAI/moda-fashionsiglip-multiview-203m" data-umami-event="hf:moda-fashionsiglip-multiview-203m">MODA</a><br><span class="muted">203M</span></th><th><a href="https://huggingface.co/Marqo/marqo-fashionSigLIP" data-umami-event="hf:org">FashionSigLIP</a><br><span class="muted">203M</span></th><th><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus" data-umami-event="hf:moda-pro-lite-plus">MODA Pro Lite+</a><br><span class="muted">213M · with recipe</span></th><th><a href="https://huggingface.co/HopitAI/moda-pro-lite" data-umami-event="hf:moda-pro-lite">MODA Pro Lite</a><br><span class="muted">213M · bare</span></th><th><a href="https://huggingface.co/srpone/zooclaw-fashionsiglip2" data-umami-event="hf:org">ZooClaw</a><br><span class="muted">375M</span></th></tr></thead>
 <tbody>
 <tr><td>KAGL (44K)</td><td class="n win">0.3370</td><td class="n"><strong>0.3221</strong></td><td class="n">0.3201</td><td class="n">0.2887</td><td class="n">0.2769</td><td class="n">0.3201</td><td class="n">0.3055</td><td class="n">0.2951</td></tr>
 <tr><td>Polyvore (94K)</td><td class="n win">0.4378</td><td class="n"><strong>0.4106</strong></td><td class="n">0.4049</td><td class="n">0.3726</td><td class="n">0.3664</td><td class="n">0.4049</td><td class="n">0.3952</td><td class="n">0.3804</td></tr>
@@ -378,7 +379,7 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);colo
 <tr><td>DeepFashion Multimodal (43K)</td><td class="n">0.0079</td><td class="n">0.0137</td><td class="n win">0.0159</td><td class="n">0.0147</td><td class="n"><strong>0.0148</strong></td><td class="n">0.0133</td><td class="n">0.0118</td><td class="n">0.0099</td></tr>
 </tbody>
 </table>
-<p><strong>MODA Pro is rank 1 or 2 on five of six rows above</strong>, making it the steadiest system in the comparison. Its mean gain over MODA on these six is <strong>+5.1%</strong> (peak +11.6%). The 878M SO400M wins the three generic-catalog benchmarks and pays 1152-d vectors on every query; ZooClaw leads only on its own vendor-constructed query sets. <strong>MODA Pro Lite+</strong> is the strongest open system at &le;250M on catalog search, leading KAGL, Polyvore and Atlas. <strong><a href="https://huggingface.co/HopitAI/moda-duo">MODA Duo</a></strong> routes each query to MODA or MODA Pro Lite+ by its shape and beats both on a mixed workload (+5.0% and +5.4% pooled over all six benchmarks, both significant) while running one encoder and one nearest-neighbour query per search.</p>
+<p><strong>MODA Pro is rank 1 or 2 on five of six rows above</strong>, making it the steadiest system in the comparison. Its mean gain over MODA on these six is <strong>+5.1%</strong> (peak +11.6%). The 878M SO400M wins the three generic-catalog benchmarks and pays 1152-d vectors on every query; ZooClaw leads only on its own vendor-constructed query sets. <strong>MODA Pro Lite+</strong> is the strongest open system at &le;250M on catalog search, leading KAGL, Polyvore and Atlas. <strong><a href="https://huggingface.co/HopitAI/moda-duo" data-umami-event="hf:moda-duo">MODA Duo</a></strong> routes each query to MODA or MODA Pro Lite+ by its shape and beats both on a mixed workload (+5.0% and +5.4% pooled over all six benchmarks, both significant) while running one encoder and one nearest-neighbour query per search.</p>
 
 <div class="note">
 <p>The evaluation is self-declared and non-blind: benchmark results were known during development. The comparison protocol (one harness, identical preprocessing per model, full corpus only) is reproducible from the repository, and each model's losses are shown, not hidden.</p>
@@ -394,14 +395,14 @@ footer{margin-top:3rem;padding-top:1.25rem;border-top:1px solid var(--line);colo
 <tr><td>MODA-SigLIP-Matryoshka @256d</td><td class="n">203M</td><td class="n">256</td><td class="n">67.42</td><td class="n">57.48</td><td class="n win">+3.58</td></tr>
 <tr><td><a href="https://serendipityoneinc.github.io/look-bench-page/">GR-Pro</a> (SerendipityOne, closed)</td><td class="n">n/a</td><td class="n">1024</td><td class="n">67.38</td><td class="n muted">&mdash;</td><td class="muted">published, not re-run here</td></tr>
 <tr><td>MODA-SigLIP-CrossDomain</td><td class="n">203M</td><td class="n">768</td><td class="n">66.52</td><td class="n">52.46</td><td class="n win">+2.68</td></tr>
-<tr><td><a href="https://huggingface.co/TianmuLab/Tianmu-MERE">Tianmu-MERE</a> (Kuaishou)</td><td class="n">1.24B</td><td class="n">512</td><td class="n">65.99</td><td class="n">52.37</td><td class="n">+2.15</td></tr>
-<tr><td><a href="https://huggingface.co/srpone/gr-lite">GR-Lite</a> (SerendipityOne, open)</td><td class="n">303M</td><td class="n">1024</td><td class="n">65.71</td><td class="n muted">&mdash;</td><td class="muted">published, not re-run here</td></tr>
-<tr><td><a href="https://huggingface.co/Marqo/marqo-fashionSigLIP">FashionSigLIP</a> (our reproduction)</td><td class="n">203M</td><td class="n">768</td><td class="n">63.84</td><td class="n">49.63</td><td class="muted">baseline used here</td></tr>
+<tr><td><a href="https://huggingface.co/TianmuLab/Tianmu-MERE" data-umami-event="hf:org">Tianmu-MERE</a> (Kuaishou)</td><td class="n">1.24B</td><td class="n">512</td><td class="n">65.99</td><td class="n">52.37</td><td class="n">+2.15</td></tr>
+<tr><td><a href="https://huggingface.co/srpone/gr-lite" data-umami-event="hf:org">GR-Lite</a> (SerendipityOne, open)</td><td class="n">303M</td><td class="n">1024</td><td class="n">65.71</td><td class="n muted">&mdash;</td><td class="muted">published, not re-run here</td></tr>
+<tr><td><a href="https://huggingface.co/Marqo/marqo-fashionSigLIP" data-umami-event="hf:org">FashionSigLIP</a> (our reproduction)</td><td class="n">203M</td><td class="n">768</td><td class="n">63.84</td><td class="n">49.63</td><td class="muted">baseline used here</td></tr>
 <tr><td>FashionSigLIP (published)</td><td class="n">203M</td><td class="n">768</td><td class="n">62.77</td><td class="n">49.44</td><td class="muted">baseline (paper)</td></tr>
 </tbody>
 </table>
 
-<p><a href="https://huggingface.co/TianmuLab/Tianmu-MERE">Tianmu-MERE</a>, the top open model on the <a href="https://serendipityoneinc.github.io/look-bench-page/">LookBench multi-attribute leaderboard</a>, was evaluated through this same harness (weighted across the four subsets); it reproduces its own published subset scores within 0.5 points, which independently validates the harness. <strong>MODA-SigLIP-Distilled leads it on all four subsets, on Fine R@1 and nDCG@5 alike, at 6× fewer parameters.</strong></p>
+<p><a href="https://huggingface.co/TianmuLab/Tianmu-MERE" data-umami-event="hf:org">Tianmu-MERE</a>, the top open model on the <a href="https://serendipityoneinc.github.io/look-bench-page/">LookBench multi-attribute leaderboard</a>, was evaluated through this same harness (weighted across the four subsets); it reproduces its own published subset scores within 0.5 points, which independently validates the harness. <strong>MODA-SigLIP-Distilled leads it on all four subsets, on Fine R@1 and nDCG@5 alike, at 6× fewer parameters.</strong></p>
 
 <p><strong>Selection and provenance.</strong> The configuration above was chosen
 from eight candidates ranked on LookBench itself, so the headline carries the upward bias of a
@@ -437,28 +438,28 @@ harness, unlike Tianmu-MERE.</p>
 <table>
 <thead><tr><th>Your workload</th><th>Use</th><th>Why</th></tr></thead>
 <tbody>
-<tr><td>Catalog / title search (marketplace queries: "red floral maxi dress")</td><td><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus">moda-pro-lite-plus</a></td><td>Leads the ≤250M class on KAGL, Polyvore and Atlas (+10.9% on KAGL over MODA). One vector per item; drop into any vector DB</td></tr>
-<tr><td>Caption-style or exact-item search (long descriptions, instance retrieval)</td><td><a href="https://huggingface.co/HopitAI/moda-duo">moda-duo</a></td><td>Routes long queries to the description-tuned constituent and short ones to MODA Pro Lite+; beats either alone on a mixed workload, one encoder per query</td></tr>
+<tr><td>Catalog / title search (marketplace queries: "red floral maxi dress")</td><td><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus" data-umami-event="hf:moda-pro-lite-plus">moda-pro-lite-plus</a></td><td>Leads the ≤250M class on KAGL, Polyvore and Atlas (+10.9% on KAGL over MODA). One vector per item; drop into any vector DB</td></tr>
+<tr><td>Caption-style or exact-item search (long descriptions, instance retrieval)</td><td><a href="https://huggingface.co/HopitAI/moda-duo" data-umami-event="hf:moda-duo">moda-duo</a></td><td>Routes long queries to the description-tuned constituent and short ones to MODA Pro Lite+; beats either alone on a mixed workload, one encoder per query</td></tr>
 <tr><td>Agentic and multi-step search, or highest accuracy with no integration work</td><td><a href="https://hopit.ai">MODA Pro</a> (hosted)</td><td>Rank 1 or 2 on five of six full-corpus benchmarks at single-model latency. One hosted API — no indexes to build or operate, which is what an agent calling retrieval repeatedly needs</td></tr>
-<tr><td>Find visually similar products from a photo</td><td><a href="https://huggingface.co/HopitAI/moda-fashion-distilled">moda-fashion-distilled</a></td><td>#1 open model on LookBench (Fine R@1 67.63, above a 1.24B model)</td></tr>
-<tr><td>Same, but index size matters</td><td><a href="https://huggingface.co/HopitAI/moda-fashion-matryoshka">moda-fashion-matryoshka</a> @256d</td><td>3× smaller index at no measurable quality loss; 32 bytes/vector with binary + Hamming rerank</td></tr>
-<tr><td>Edge / mobile deployment</td><td><a href="https://huggingface.co/HopitAI/moda-fashion-vision-fp16">moda-fashion-vision-fp16</a></td><td>186 MB vision tower</td></tr>
-<tr><td>Cheapest possible robust default</td><td><a href="https://huggingface.co/HopitAI/moda-duo">moda-duo</a></td><td>Covers both query shapes without choosing; two CPU-servable indexes, one query each</td></tr>
+<tr><td>Find visually similar products from a photo</td><td><a href="https://huggingface.co/HopitAI/moda-fashion-distilled" data-umami-event="hf:moda-fashion-distilled">moda-fashion-distilled</a></td><td>#1 open model on LookBench (Fine R@1 67.63, above a 1.24B model)</td></tr>
+<tr><td>Same, but index size matters</td><td><a href="https://huggingface.co/HopitAI/moda-fashion-matryoshka" data-umami-event="hf:moda-fashion-matryoshka">moda-fashion-matryoshka</a> @256d</td><td>3× smaller index at no measurable quality loss; 32 bytes/vector with binary + Hamming rerank</td></tr>
+<tr><td>Edge / mobile deployment</td><td><a href="https://huggingface.co/HopitAI/moda-fashion-vision-fp16" data-umami-event="hf:moda-fashion-vision-fp16">moda-fashion-vision-fp16</a></td><td>186 MB vision tower</td></tr>
+<tr><td>Cheapest possible robust default</td><td><a href="https://huggingface.co/HopitAI/moda-duo" data-umami-event="hf:moda-duo">moda-duo</a></td><td>Covers both query shapes without choosing; two CPU-servable indexes, one query each</td></tr>
 </tbody>
 </table>
-<p class="muted">All models serve on CPU. Where a model is the wrong pick, its row above says so implicitly. Pro Lite is not the choice for instance retrieval (it loses In-Shop badly), and MODA is not the choice for marketplace titles. Full loss tables: <a href="https://github.com/hopit-ai/Moda">repository</a>.</p>
+<p class="muted">All models serve on CPU. Where a model is the wrong pick, its row above says so implicitly. Pro Lite is not the choice for instance retrieval (it loses In-Shop badly), and MODA is not the choice for marketplace titles. Full loss tables: <a href="https://github.com/hopit-ai/Moda" data-umami-event="gh:Moda">repository</a>.</p>
 
 <h2>Models</h2>
 <table>
 <thead><tr><th>Model</th><th>Task</th><th>Params</th><th>Dim</th><th>Best for</th></tr></thead>
 <tbody>
-<tr><td><a href="https://huggingface.co/HopitAI/moda-fashionsiglip-multiview-203m">moda-fashionsiglip-multiview-203m</a></td><td>Text to image</td><td class="n">203M</td><td class="n">768</td><td>Searching a catalog in plain language. Zero added parameters.</td></tr>
-<tr><td><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus">moda-pro-lite-plus</a></td><td>Text to image</td><td class="n">213M</td><td class="n">768</td><td>Strongest open catalog-search checkpoint; use with its serving recipe as MODA Pro Lite+</td></tr>
-<tr><td><a href="https://huggingface.co/HopitAI/moda-duo">moda-duo</a></td><td>Text to image</td><td class="n">213M</td><td class="n">768</td><td>Two open indexes, one query; picks MODA or Pro Lite+ per query</td></tr>
-<tr><td><a href="https://huggingface.co/HopitAI/moda-fashion-distilled">moda-fashion-distilled</a></td><td>Image to image</td><td class="n">203M</td><td class="n">768</td><td>Best overall quality</td></tr>
-<tr><td><a href="https://huggingface.co/HopitAI/moda-fashion-matryoshka">moda-fashion-matryoshka</a></td><td>Image to image</td><td class="n">203M</td><td class="n">64–768</td><td>Choose your dimension at query time</td></tr>
-<tr><td><a href="https://huggingface.co/HopitAI/moda-fashion-distilled-512d">moda-fashion-distilled-512d</a></td><td>Image to image</td><td class="n">203M</td><td class="n">512</td><td>Compact indexes at no quality loss</td></tr>
-<tr><td><a href="https://huggingface.co/HopitAI/moda-fashion-vision-fp16">moda-fashion-vision-fp16</a></td><td>Image to image</td><td class="n">93M vision</td><td class="n">768</td><td>Edge and mobile (186 MB)</td></tr>
+<tr><td><a href="https://huggingface.co/HopitAI/moda-fashionsiglip-multiview-203m" data-umami-event="hf:moda-fashionsiglip-multiview-203m">moda-fashionsiglip-multiview-203m</a></td><td>Text to image</td><td class="n">203M</td><td class="n">768</td><td>Searching a catalog in plain language. Zero added parameters.</td></tr>
+<tr><td><a href="https://huggingface.co/HopitAI/moda-pro-lite-plus" data-umami-event="hf:moda-pro-lite-plus">moda-pro-lite-plus</a></td><td>Text to image</td><td class="n">213M</td><td class="n">768</td><td>Strongest open catalog-search checkpoint; use with its serving recipe as MODA Pro Lite+</td></tr>
+<tr><td><a href="https://huggingface.co/HopitAI/moda-duo" data-umami-event="hf:moda-duo">moda-duo</a></td><td>Text to image</td><td class="n">213M</td><td class="n">768</td><td>Two open indexes, one query; picks MODA or Pro Lite+ per query</td></tr>
+<tr><td><a href="https://huggingface.co/HopitAI/moda-fashion-distilled" data-umami-event="hf:moda-fashion-distilled">moda-fashion-distilled</a></td><td>Image to image</td><td class="n">203M</td><td class="n">768</td><td>Best overall quality</td></tr>
+<tr><td><a href="https://huggingface.co/HopitAI/moda-fashion-matryoshka" data-umami-event="hf:moda-fashion-matryoshka">moda-fashion-matryoshka</a></td><td>Image to image</td><td class="n">203M</td><td class="n">64–768</td><td>Choose your dimension at query time</td></tr>
+<tr><td><a href="https://huggingface.co/HopitAI/moda-fashion-distilled-512d" data-umami-event="hf:moda-fashion-distilled-512d">moda-fashion-distilled-512d</a></td><td>Image to image</td><td class="n">203M</td><td class="n">512</td><td>Compact indexes at no quality loss</td></tr>
+<tr><td><a href="https://huggingface.co/HopitAI/moda-fashion-vision-fp16" data-umami-event="hf:moda-fashion-vision-fp16">moda-fashion-vision-fp16</a></td><td>Image to image</td><td class="n">93M vision</td><td class="n">768</td><td>Edge and mobile (186 MB)</td></tr>
 </tbody>
 </table>
 
@@ -479,7 +480,7 @@ python inference.py --image path/to/image.jpg</code></pre>
 <p>On image-to-image retrieval, MODA reaches Fine Recall@1 of 67.63 against a reproduced FashionSigLIP baseline of 63.84, as a single 203M model. On text-to-image retrieval across six public benchmarks, the multi-view system beats FashionSigLIP on four with statistical significance, improves the point estimate on all six, and loses none, at the same parameters and dimension.</p>
 
 <h3>What are MODA Pro Lite and MODA Pro?</h3>
-<p>MODA Pro Lite is a trained 213M fashion encoder released as open weights (<a href="https://huggingface.co/HopitAI/moda-pro-lite">HopitAI/moda-pro-lite</a>): a verified fashion-vocabulary build, fine-tuned with a proprietary recipe on LLM-annotated commercial product data. It beats MODA on catalog search at full corpus as a plain bi-encoder. MODA Pro is our closed, hosted retrieval system, rank 1 or 2 on five of six full-corpus benchmarks at single-model query latency. Its weights and architecture are not distributed; it is available as a hosted service from Hopit AI.</p>
+<p>MODA Pro Lite is a trained 213M fashion encoder released as open weights (<a href="https://huggingface.co/HopitAI/moda-pro-lite" data-umami-event="hf:moda-pro-lite">HopitAI/moda-pro-lite</a>): a verified fashion-vocabulary build, fine-tuned with a proprietary recipe on LLM-annotated commercial product data. It beats MODA on catalog search at full corpus as a plain bi-encoder. MODA Pro is our closed, hosted retrieval system, rank 1 or 2 on five of six full-corpus benchmarks at single-model query latency. Its weights and architecture are not distributed; it is available as a hosted service from Hopit AI.</p>
 
 <h3>Is the text-to-image model a new set of weights?</h3>
 <p>No. It is a retrieval system, not a checkpoint. It downloads the unchanged Apache-2.0 <code>Marqo/marqo-fashionSigLIP</code> weights and applies a frozen recipe: two text encodings per query, three image views per product, and a late fusion step. There are no weight files to download from MODA itself.</p>
@@ -496,14 +497,14 @@ python inference.py --image path/to/image.jpg</code></pre>
 <h2>The write-up</h2>
 <p>Eight posts covering how the pipeline was built and measured, including the experiments that failed.</p>
 <ul>
-<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post.md">Building a zero-shot fashion search pipeline</a>: nDCG@10 0.0543</li>
-<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase2b.md">The one swap that beat weeks of tuning</a>: SPLADE, +38%</li>
-<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase3a_3b.md">$25 beat everything we had built</a>: LLM-graded labels</li>
-<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase3c.md">Training the retriever on its own mistakes</a>: project best 0.1063</li>
-<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase4.md">Adding eyes to the search engine</a>: a published negative result</li>
-<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase5.md">Beating FashionSigLIP</a>: LookBench image-to-image</li>
-<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase6.md">One model, five sizes</a>: Matryoshka and quantization</li>
-<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase7.md">Where we started, and where we ended up</a>: text to image at equal parameters</li>
+<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post.md" data-umami-event="gh:Moda/blog_post.md">Building a zero-shot fashion search pipeline</a>: nDCG@10 0.0543</li>
+<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase2b.md" data-umami-event="gh:Moda/blog_post_phase2b.md">The one swap that beat weeks of tuning</a>: SPLADE, +38%</li>
+<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase3a_3b.md" data-umami-event="gh:Moda/blog_post_phase3a_3b.md">$25 beat everything we had built</a>: LLM-graded labels</li>
+<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase3c.md" data-umami-event="gh:Moda/blog_post_phase3c.md">Training the retriever on its own mistakes</a>: project best 0.1063</li>
+<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase4.md" data-umami-event="gh:Moda/blog_post_phase4.md">Adding eyes to the search engine</a>: a published negative result</li>
+<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase5.md" data-umami-event="gh:Moda/blog_post_phase5.md">Beating FashionSigLIP</a>: LookBench image-to-image</li>
+<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase6.md" data-umami-event="gh:Moda/blog_post_phase6.md">One model, five sizes</a>: Matryoshka and quantization</li>
+<li><a href="https://github.com/hopit-ai/Moda/blob/main/blog_post_phase7.md" data-umami-event="gh:Moda/blog_post_phase7.md">Where we started, and where we ended up</a>: text to image at equal parameters</li>
 </ul>
 
 <h2>Citation</h2>
@@ -515,8 +516,8 @@ python inference.py --image path/to/image.jpg</code></pre>
 }</code></pre>
 
 <footer>
-<p>MODA is built by The FI Company, a project within <a href="https://hopit.ai">Hopit AI</a>. Code and models: <a href="https://github.com/hopit-ai/Moda">github.com/hopit-ai/Moda</a> · <a href="https://huggingface.co/HopitAI">huggingface.co/HopitAI</a>. MIT License.</p>
-<p>All figures on this page are reproducible from the repository and trace to frozen result artifacts under <code>results/</code>. <a href="https://github.com/hopit-ai/Moda/blob/main/REPRODUCE.md">Step-by-step reproduction recipe →</a></p>
+<p>MODA is built by The FI Company, a project within <a href="https://hopit.ai">Hopit AI</a>. Code and models: <a href="https://github.com/hopit-ai/Moda" data-umami-event="gh:Moda">github.com/hopit-ai/Moda</a> · <a href="https://huggingface.co/HopitAI" data-umami-event="hf:org">huggingface.co/HopitAI</a>. MIT License.</p>
+<p>All figures on this page are reproducible from the repository and trace to frozen result artifacts under <code>results/</code>. <a href="https://github.com/hopit-ai/Moda/blob/main/REPRODUCE.md" data-umami-event="gh:Moda/REPRODUCE.md">Step-by-step reproduction recipe →</a></p>
 </footer>
 
 </div>
